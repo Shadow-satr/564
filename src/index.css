@@ -106,8 +106,8 @@ body {
 
 .todo-list li > button {
   border: 0;
-  background: #fee2e2;
-  color: #991b1b;
+  background: #ec4899;
+  color: #ffffff;
   border-radius: 8px;
   padding: 8px 10px;
   cursor: pointer;
